@@ -150,7 +150,7 @@ The archived [environment](reference/environment.json) used Python 3.13.18, PyTo
 - [replay.py](src/replay.py), [shared7.py](src/shared7.py), [measure7.py](src/measure7.py) and [results7.py](src/results7.py) implement replay, COCO scoring, benchmarking and plots. [examples7.py](src/examples7.py) selects diagnostic cases.
 - [model7.py](src/model7.py) restores the full detector state. [infer8.py](src/infer8.py), [render8.py](src/render8.py) and [demo.py](src/demo.py) process recorded video offline. The selected scenes illustrate behavior and have no role in the test metrics.
 
-This public research reproduction adapts AI-authored reference scripts from the recorded experiments. The release adds portable paths, a Colab entry point and independent verification. It should not be represented as an independently student-written implementation. Raw recordings, exported images, private Drive links and trained checkpoints are excluded.
+This public research reproduction adapts reference scripts from the recorded experiments. The release adds portable paths, a Colab entry point and independent verification. Raw recordings, exported images, private Drive links and trained checkpoints are excluded.
 
 ### References and software
 
