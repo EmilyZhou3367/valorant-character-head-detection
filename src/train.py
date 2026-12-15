@@ -1,4 +1,4 @@
-"""AI-authored reference training loop adapted from the recorded Colab experiments."""
+"""Training loop adapted from the recorded Colab experiments."""
 
 import contextlib
 import csv
