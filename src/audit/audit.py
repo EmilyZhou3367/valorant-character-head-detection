@@ -1,5 +1,4 @@
 """Local staging and QC utility. Receives two unmodified Roboflow YOLOv8 zip exports.
-This is an assistant-created data check, separate from student submission code.
 """
 
 import csv
